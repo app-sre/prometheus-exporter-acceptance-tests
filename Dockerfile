@@ -1,6 +1,6 @@
 #
 # Base image with defaults for all stages
-FROM registry.access.redhat.com/ubi9/python-314@sha256:da5ddd149c78475dd51000f984977811f4042fba93e9c3c10f55b3098f513810 AS base
+FROM registry.access.redhat.com/ubi9/python-314@sha256:1733b52fbcf77f539f8e96efebb4d2c0f4bdb54657f0e73b069cfe7998f267d3 AS base
 
 # Keep this version tag in sync with pyproject.toml or feel free to remove it
 LABEL konflux.additional-tags="0.2.0"
